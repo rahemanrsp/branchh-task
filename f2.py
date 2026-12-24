@@ -1,1 +1,3 @@
 print("F2 ADD IN MASTER")
+
+print("F2 IS UPDATED BY RELEASE ")
